@@ -2,7 +2,7 @@
 
 Public product homepage for AccountYah.
 
-[Open the website](https://wmbgo.github.io/AccountYah-website/)
+[Open the website](https://wmbgo.github.io/accountyah/)
 
 Windows and macOS desktop downloads are **Coming soon**. All preview accounts are fictional.
 
